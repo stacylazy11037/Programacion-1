@@ -37,8 +37,8 @@ Este programa permite jugar piedra papel y tijeras
 - Tener un IDE que te permita ejecutarlo.
 **Ubicación:** `Programacion-1/piedrapapelytijerasjejejej.py`
 **Para ejecutarlo:**
-```Tienes que abrir el programa y ejecutarlo. Sencillo.
-```
+Tienes que abrir el programa y ejecutarlo. Sencillo.
+
 
 ## Ejemplo de funcionamiento
 Al ejecutar `piedrapapelytijerasjejejej.py`, el programa hace que una variable llamada maquina elija un número del 1 al 3 y espera tu respuesta para decidir quien será el ganador
@@ -60,8 +60,7 @@ Este programa permite ver su tu palabra es un palindromo o no.
 - Tener un IDE que pueda ejecutar codigo de python
 **Ubicación:** `Programacion-1/palindromo.py`
 **Para ejecutarlo:**
-```Tienes que abrir el programa y ejecutarlo. Sencillo.
-```
+Tienes que abrir el programa y ejecutarlo. Sencillo.
 
 ## Ejemplo de funcionamiento
 Al ejecutar `PALINDROIMO.py`, el programa detecta si una palabra tiene la misma cantidad de letras y si la palabra al revéz da lo mismo que la palabra normal.
@@ -81,8 +80,8 @@ Este programa permite corroborar si un número es perfecto o no (La mayoría no 
 - Tener un IDE que pueda ejecutar codigo de python
 **Ubicación:** `Programacion-1/numeroperfecto.py`
 **Para ejecutarlo:**
-```Tienes que abrir el programa y ejecutarlo. Sencillo.
-```
+Tienes que abrir el programa y ejecutarlo. Sencillo.
+
 
 ## Ejemplo de funcionamiento
 Al ejecutar `numeroperfecto.py`, el programa agarra tu número y determina sus divisores, luego los suma, si la suma de los divisores son los mismos que el mismo número que se puso entonces ese número es perfecto.
