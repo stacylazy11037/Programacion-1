@@ -28,7 +28,7 @@ Aquí para ejecutar el programa es muy facil, lo abres con tu IDE de confianza, 
 | `Programacion-1/piedrapapelytijerasjejejej.py` | Es un juego de piedra papel y tijeras hecho en python, tienes que elegir un número del 1 al 3 y competir contra una maquina que tambien va a hacer lo mismo de manera aleatoria, dependiendo de lo que elijas tu o la maquina se verá quien es el ganador. 
 
 ## Ejecución del programa
-### Calculadora básica
+### Piedra papel y tijeras
 Este programa permite jugar piedra papel y tijeras
 **Requisitos:**
 - Tener instalado Python 3.
@@ -49,4 +49,4 @@ La maquina eligió 2: Papel
 Ganaste!
 ```
 
-![Ejecución del programa](capturas/Captura de pantalla 2026-12-09 134030.png)
+![Ejecución del programa](capturas/ejecucion.png)
