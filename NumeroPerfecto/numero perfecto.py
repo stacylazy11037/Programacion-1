@@ -1,4 +1,4 @@
-n=int(input("Numero kawaaaii=\n"))
+n=int(input("Numero=\n"))
 
 suma=0
 
@@ -9,7 +9,7 @@ for i in range (1, n):
 print(f"La suma de todos los divisores de {n} sin incluirlo es {suma}")
 
 if n==suma:
-    print (f"El numero {n} es perfecto KAWAIII")
+    print (f"El numero {n} es perfecto")
 else:
     print ("Emmm ese numero no es perfecto... problematico!")
     
